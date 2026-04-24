@@ -1,0 +1,23 @@
+{
+    "users": {
+    "validUser": {
+        "firstName": "maria",
+        "lastName": "silva",
+        "username": "MariaSilva",
+        "password": "1234",
+        "confirmPassword": "1234"
+    },
+    "missingUsername": {
+        "firstName": "maria",
+        "lastName": "silva",
+        "password": "1234",
+        "confirmPassword": "1234"
+    }
+    },
+    "login": {
+        "invalidCredentials": {
+            "username": "Mariailva",
+            "password": "1234"
+        }
+    }
+}
