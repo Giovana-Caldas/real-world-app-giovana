@@ -16,12 +16,10 @@ class LoginPage {
         cy.visit('/signin')
     }
 
-    fillFields(username, password) {
+    login(username, password) {
+        this.acessLoginPage()
         cy.get(this.selectorsList().usernameField).type(username)
         cy.get(this.selectorsList().passwordField).type(password)
-    }
-
-    buttonLogin() {
         cy.get(this.selectorsList().button).click()
     }
 

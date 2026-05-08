@@ -1,6 +1,6 @@
 import { RttRounded } from '@mui/icons-material';
-import userData from '../../fixtures/users/userData.json'
-import RegisterPage from '../../pages/registerPage'
+import userData from '../../../fixtures/users/userData.json'
+import RegisterPage from '../../../pages/registerPage'
 
 const registerPage = new RegisterPage()
 

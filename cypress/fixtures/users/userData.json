@@ -19,5 +19,10 @@
             "username": "Mariailva",
             "password": "1234"
         }
+    },
+    "bankDetails": {
+        "bankName": "Bank Test",
+        "routingNumber": "123456789",
+        "accountNumber": "12345678910"
     }
 }
