@@ -11,7 +11,7 @@
       "phoneNumber": "398-225-9900",
       "avatar": "https://avatars.dicebear.com/api/human/uBmeaz5pX.svg",
       "defaultPrivacyLevel": "public",
-      "balance": 150953,
+      "balance": 650953,
       "createdAt": "2023-03-09T22:26:40.101Z",
       "modifiedAt": "2024-03-07T10:07:57.580Z"
     },
@@ -76,15 +76,48 @@
       "modifiedAt": "2024-03-07T00:07:36.510Z"
     },
     {
-      "id": "XVlWrwcJE",
-      "uuid": "c1e68f8f-1d12-46a2-b835-0dab8763cfe7",
+      "id": "wrdq96iZl",
+      "uuid": "923eba25-ac8b-4152-af1a-6bb10969866a",
+      "firstName": "clara",
+      "lastName": "laura",
+      "username": "llauraclara",
+      "password": "$2a$10$iBFNJV/NcKeZb7m3I5x40ezXermPaHZN1bXzu.ICwdJCcL0rKRcru",
+      "balance": 0,
+      "createdAt": "2026-05-18T21:20:11.788Z",
+      "modifiedAt": "2026-05-18T21:20:11.788Z"
+    },
+    {
+      "id": "sUwf2xO8G",
+      "uuid": "9f063fa1-f0e8-4708-b1e3-283315f66fe0",
       "firstName": "maria",
       "lastName": "silva",
       "username": "MariaSilva",
-      "password": "$2a$10$EBd9Oz9871EqnXZdybUC1OR4IroTnAporVSrBfeKfcW4ieaZ1n5HS",
+      "password": "$2a$10$jXXjOUWUcStxjwH11obM6eIxjw3JRzH8dkqVnuc/kqTp7vq3AifsC",
       "balance": 0,
-      "createdAt": "2026-05-08T01:27:38.633Z",
-      "modifiedAt": "2026-05-08T01:27:38.633Z"
+      "createdAt": "2026-05-18T21:31:05.935Z",
+      "modifiedAt": "2026-05-18T21:31:05.935Z"
+    },
+    {
+      "id": "FFDU3UWiG",
+      "uuid": "ca3594b5-fa2e-45ae-a752-d3cda6b1719f",
+      "firstName": "fafa",
+      "lastName": "fafa",
+      "username": "fafa",
+      "password": "$2a$10$CijH7nXbUBAsRU63QeJqXukA4tc4xTfuQZaC0hnK20JY5N2lPVkBq",
+      "balance": 0,
+      "createdAt": "2026-05-18T22:15:24.626Z",
+      "modifiedAt": "2026-05-18T22:15:24.626Z"
+    },
+    {
+      "id": "O_ljXMxf1",
+      "uuid": "8ce945f1-46d1-4fc0-9c9f-cebffd537f92",
+      "firstName": "gaga",
+      "lastName": "gaga",
+      "username": "gaga",
+      "password": "$2a$10$snZHvE7z9/Fgx8vEqkMtVOrsfBUgXFu1ZrK7JT7bkov3ZzwChrDFm",
+      "balance": 0,
+      "createdAt": "2026-05-18T22:16:33.322Z",
+      "modifiedAt": "2026-05-18T22:16:33.322Z"
     }
   ],
   "contacts": [
@@ -266,15 +299,48 @@
       "modifiedAt": "2024-03-07T08:44:31.174Z"
     },
     {
-      "id": "8Ii-eRnCV",
-      "uuid": "98e404f3-1272-43ce-be0d-505c1a96f6e3",
-      "userId": "XVlWrwcJE",
+      "id": "22RQsxjtJ",
+      "uuid": "416cc1b3-0c63-40b9-a6c1-43f494539133",
+      "userId": "wrdq96iZl",
+      "bankName": "Central BC",
+      "accountNumber": "123456789101",
+      "routingNumber": "515566556",
+      "isDeleted": false,
+      "createdAt": "2026-05-18T21:20:48.623Z",
+      "modifiedAt": "2026-05-18T21:20:48.623Z"
+    },
+    {
+      "id": "104CT1VBq",
+      "uuid": "46c79500-4254-443f-8685-dec21f519b86",
+      "userId": "sUwf2xO8G",
       "bankName": "Bank Test",
       "accountNumber": "12345678910",
       "routingNumber": "123456789",
       "isDeleted": false,
-      "createdAt": "2026-05-08T01:29:31.545Z",
-      "modifiedAt": "2026-05-08T01:29:31.545Z"
+      "createdAt": "2026-05-18T22:13:42.562Z",
+      "modifiedAt": "2026-05-18T22:13:42.562Z"
+    },
+    {
+      "id": "9odUpjkWo",
+      "uuid": "1c873164-44c2-4b77-ac74-d583c63d0441",
+      "userId": "FFDU3UWiG",
+      "bankName": "Central BC",
+      "accountNumber": "123456789101",
+      "routingNumber": "123456789",
+      "isDeleted": false,
+      "createdAt": "2026-05-18T22:15:41.817Z",
+      "modifiedAt": "2026-05-18T22:15:41.817Z"
+    },
+    {
+      "id": "IN42PICNx",
+      "uuid": "9b634f9a-67ae-4a7e-9b8a-e77debb2473e",
+      "userId": "O_ljXMxf1",
+      "bankName": "Central BC",
+      "accountNumber": "123456789101",
+      "routingNumber": "123456789",
+      "isDeleted": false,
+      "createdAt": "2026-05-18T22:19:22.006Z",
+      "modifiedAt": "2026-05-18T22:19:22.006Z"
     }
   ],
   "transactions": [
@@ -9877,6 +9943,29 @@
       "requestResolvedAt": "",
       "createdAt": "2023-11-10T07:15:28.127Z",
       "modifiedAt": "2024-03-07T21:58:09.668Z"
+    },
+    {
+      "id": "qYoRmByXr",
+      "uuid": "e37e5c3f-75ff-476a-969a-569eae07d5ba",
+      "amount": 500000,
+      "description": "Estou te enviando dinheiro",
+      "receiverId": "uBmeaz5pX",
+      "senderId": "sUwf2xO8G",
+      "status": "complete",
+      "createdAt": "2026-05-18T22:18:48.877Z",
+      "modifiedAt": "2026-05-18T22:18:48.877Z"
+    },
+    {
+      "id": "U15M9sLAg",
+      "uuid": "c2219a15-cf3f-41ee-8344-db43ac629b65",
+      "amount": 5000000000000,
+      "description": "Estou te enviando dinheiro",
+      "receiverId": "uBmeaz5pX",
+      "senderId": "O_ljXMxf1",
+      "status": "pending",
+      "requestStatus": "pending",
+      "createdAt": "2026-05-18T22:19:37.607Z",
+      "modifiedAt": "2026-05-18T22:19:37.607Z"
     }
   ],
   "likes": [
@@ -10453,6 +10542,26 @@
       "isRead": false,
       "createdAt": "2024-02-01T18:53:45.699Z",
       "modifiedAt": "2024-03-07T17:13:52.110Z"
+    },
+    {
+      "id": "MTovC_lvi5",
+      "uuid": "93e69c75-dd40-4652-b3fd-9b132cbca2e9",
+      "userId": "uBmeaz5pX",
+      "transactionId": "qYoRmByXr",
+      "status": "received",
+      "isRead": false,
+      "createdAt": "2026-05-18T22:18:48.906Z",
+      "modifiedAt": "2026-05-18T22:18:48.906Z"
+    },
+    {
+      "id": "UO_nb32YRr",
+      "uuid": "9f18a79f-96c9-485d-811d-7b0f171177ba",
+      "userId": "uBmeaz5pX",
+      "transactionId": "U15M9sLAg",
+      "status": "requested",
+      "isRead": false,
+      "createdAt": "2026-05-18T22:19:37.613Z",
+      "modifiedAt": "2026-05-18T22:19:37.613Z"
     }
   ],
   "banktransfers": [
@@ -11005,6 +11114,16 @@
       "transactionId": "gaggAe7wNoiC",
       "createdAt": "2023-03-24T22:18:19.407Z",
       "modifiedAt": "2024-03-07T13:32:42.472Z"
+    },
+    {
+      "id": "5mMs4uFG1b",
+      "uuid": "2ed66b95-50d2-49b5-a5fb-cd70890e58aa",
+      "userId": "sUwf2xO8G",
+      "amount": 500000,
+      "transactionId": "qYoRmByXr",
+      "type": "withdrawal",
+      "createdAt": "2026-05-18T22:18:48.886Z",
+      "modifiedAt": "2026-05-18T22:18:48.886Z"
     }
   ]
 }

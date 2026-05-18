@@ -24,5 +24,9 @@
         "bankName": "Bank Test",
         "routingNumber": "123456789",
         "accountNumber": "12345678910"
+    },
+    "validTransaction": {
+        "amountInput": "5000",
+        "noteInput": "Estou te enviando dinheiro"
     }
 }
