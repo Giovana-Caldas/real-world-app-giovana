@@ -30,7 +30,7 @@ describe('Enviar dinheiro com saldo insuficiente', () => {
       bankAccount.completeOnboardingIfVisible(userData.bankDetails.bankName, userData.bankDetails.routingNumber, userData.bankDetails.accountNumber)
     })
 
-  it('Deve exibir mensagem de erro ao enviar dinheiro sem saldo suficiente', () => {
-    // Implemente os passos do caso de teste aqui
+  it('Deve exibir mensagem de erro ao enviar dinheiro sem saldo suficiente/Deve exibir mensagem de erro ao tentar enviar dinhero sem preencher informações obrigatórias ', () => {
+    paymentPage.faildSendMoney(userData.validTransaction.noteInput)
   });
 });
